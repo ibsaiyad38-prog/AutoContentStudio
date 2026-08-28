@@ -1,0 +1,6 @@
+{
+  "name": "AutoContent Studio",
+  "description": "Automated multi-platform content generation, 24-hour advance video previews, and intelligent multi-language publishing studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
